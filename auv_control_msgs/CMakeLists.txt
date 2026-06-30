@@ -17,6 +17,7 @@ rosidl_generate_interfaces(auv_control_msgs
   "msg/ImpedanceCommand.msg"
   "action/FollowCartesianTrajectory.action"
   "msg/ImpedanceStateStamped.msg"
+  "msg/RobustControllerStateStamped.msg"
   DEPENDENCIES builtin_interfaces std_msgs geometry_msgs trajectory_msgs
 )
 
